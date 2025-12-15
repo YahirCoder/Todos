@@ -1,0 +1,37 @@
+name: todosenuno
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Rango de SDK más seguro
+
+dependencies:
+  # Usa 2 espacios exactos para la sangría
+  flutter:
+    sdk: flutter
+
+  # 1. Iconos
+  cupertino_icons: ^1.0.2
+
+  # 2. Firebase
+  firebase_core: ^3.2.0
+  cloud_firestore: ^5.1.0
+
+  # 3. API
+  http: ^1.2.1
+
+  # 4. Carrusel
+  carousel_slider: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Solo debe haber UNA entrada de flutter_lints
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - images/
